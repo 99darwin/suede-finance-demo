@@ -63,7 +63,7 @@
       metaEl.innerHTML = `Committing to <strong style="color:var(--umber-deep);font-weight:500;">${raise.name}</strong>`;
     }
     const exitEl = document.getElementById("commit-exit");
-    if (exitEl) exitEl.setAttribute("href", `/raises/${slug}/index.html`);
+    if (exitEl) exitEl.setAttribute("href", `raises/${slug}/index.html`);
 
     const defaultAmount = Math.max(raise.minCheck, Math.min(100000, raise.raising - raise.committed));
 
@@ -659,7 +659,7 @@
       : `<button class="btn btn-primary" id="continue-btn" ${canGo ? "" : "disabled"}>Continue &rarr;</button>`;
     const back =
       state.stage === 0
-        ? `<a class="btn btn-secondary" href="/raises/${state.raise.slug}/index.html">Cancel</a>`
+        ? `<a class="btn btn-secondary" href="raises/${state.raise.slug}/index.html">Cancel</a>`
         : `<button class="btn btn-secondary" id="back-btn">Back</button>`;
     return `
       <div class="stage-nav">
@@ -716,7 +716,7 @@
         <p>Your commitment of <strong style="color:var(--umber-deep);">${window.SUEDE_FORMAT.full(state.amount)}</strong> to ${state.raise.name} has been recorded. You'll receive a close notification on ${state.raise.closeDate}.</p>
         <div class="commit-success__id">Commit ID: ${state.commitId}</div>
         <div style="margin-top:32px;">
-          <a href="/raises/${state.raise.slug}/index.html" style="color:var(--muted);font-size:0.92rem;">Return to deal page &rarr;</a>
+          <a href="raises/${state.raise.slug}/index.html" style="color:var(--muted);font-size:0.92rem;">Return to deal page &rarr;</a>
         </div>
       </div>
 

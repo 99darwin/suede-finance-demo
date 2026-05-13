@@ -90,7 +90,7 @@
         <div class="container">
           <div class="action-band" style="border-bottom:0;">
             <div class="action-band__left">
-              <a class="btn btn-primary btn-lg" href="/raises/${raise.slug}/commit/index.html">Commit to this raise</a>
+              <a class="btn btn-primary btn-lg" href="raises/${raise.slug}/commit/index.html">Commit to this raise</a>
               <a class="btn btn-text" href="#materials" data-materials>Download materials</a>
             </div>
             <div class="action-band__mcp" aria-label="Agent endpoint">mcp://raises/${raise.slug}</div>
@@ -124,9 +124,9 @@
   function renderBreadcrumb(raise) {
     return `
       <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="/raises/index.html">Raises</a>
+        <a href="raises/index.html">Raises</a>
         <span class="breadcrumb__sep">/</span>
-        <a href="/raises/index.html">${raise.category}</a>
+        <a href="raises/index.html">${raise.category}</a>
         <span class="breadcrumb__sep">/</span>
         <span>${raise.name}</span>
       </nav>

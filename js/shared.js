@@ -11,7 +11,7 @@
     const link = document.createElement("link");
     link.rel = "icon";
     link.type = "image/svg+xml";
-    link.href = "/favicon.svg";
+    link.href = "favicon.svg";
     document.head.appendChild(link);
   }
 
@@ -30,18 +30,18 @@
     const html = `
       <header class="site-header">
         <div class="site-header__inner">
-          <a class="wordmark" href="/index.html">Suede</a>
+          <a class="wordmark" href="index.html">Suede</a>
           <nav class="site-nav">
-            <a href="/raises/index.html" class="${active === "raises" ? "active" : ""}">Raises</a>
-            <a href="/how-it-works/index.html" class="${active === "how" ? "active" : ""}">How it works</a>
-            <a href="/for-issuers/index.html" class="${active === "issuers" ? "active" : ""}">For Issuers</a>
-            <a href="/about/index.html" class="${active === "about" ? "active" : ""}">About</a>
+            <a href="raises/index.html" class="${active === "raises" ? "active" : ""}">Raises</a>
+            <a href="how-it-works/index.html" class="${active === "how" ? "active" : ""}">How it works</a>
+            <a href="for-issuers/index.html" class="${active === "issuers" ? "active" : ""}">For Issuers</a>
+            <a href="about/index.html" class="${active === "about" ? "active" : ""}">About</a>
           </nav>
           <div class="audience-toggle" role="group" aria-label="Audience">
             <button data-aud-toggle="issuers" class="${audience === "issuers" ? "active" : ""}">Issuers</button>
             <button data-aud-toggle="investors" class="${audience === "investors" ? "active" : ""}">Investors</button>
           </div>
-          <a href="/for-issuers/index.html" class="btn btn-primary">List your raise</a>
+          <a href="for-issuers/index.html" class="btn btn-primary">List your raise</a>
         </div>
       </header>
     `;
@@ -89,25 +89,25 @@
             <div class="footer-col">
               <h5>Platform</h5>
               <ul>
-                <li><a href="/raises/index.html">Browse raises</a></li>
-                <li><a href="/for-issuers/index.html">List your raise</a></li>
-                <li><a href="/how-it-works/index.html">How it works</a></li>
+                <li><a href="raises/index.html">Browse raises</a></li>
+                <li><a href="for-issuers/index.html">List your raise</a></li>
+                <li><a href="how-it-works/index.html">How it works</a></li>
               </ul>
             </div>
             <div class="footer-col">
               <h5>Resources</h5>
               <ul>
-                <li><a href="/about/index.html">About</a></li>
-                <li><a href="/about/index.html">Press</a></li>
-                <li><a href="/about/index.html">Diligence standards</a></li>
+                <li><a href="about/index.html">About</a></li>
+                <li><a href="about/index.html">Press</a></li>
+                <li><a href="about/index.html">Diligence standards</a></li>
               </ul>
             </div>
             <div class="footer-col">
               <h5>Legal</h5>
               <ul>
-                <li><a href="/about/index.html">Disclosures</a></li>
-                <li><a href="/about/index.html">Privacy</a></li>
-                <li><a href="/about/index.html">Terms</a></li>
+                <li><a href="about/index.html">Disclosures</a></li>
+                <li><a href="about/index.html">Privacy</a></li>
+                <li><a href="about/index.html">Terms</a></li>
               </ul>
             </div>
             <div class="footer-col">
@@ -140,7 +140,7 @@
     const featured = !!opts.featured;
     const closeStatus = raise.status === "closing-soon" ? "status--closing" : raise.status === "closed" ? "status--closed" : "";
     return `
-      <a class="raise-card ${featured ? "is-feature" : ""}" href="/raises/${raise.slug}/index.html">
+      <a class="raise-card ${featured ? "is-feature" : ""}" href="raises/${raise.slug}/index.html">
         <div class="raise-card__top">
           <span class="tag-chip">${raise.tagFull}</span>
           <span class="status ${closeStatus}">
