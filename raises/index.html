@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live raises — Suede</title>
+  <meta name="description" content="Curated private capital raises on Suede. Real estate, operating businesses, infrastructure, trade finance, and regulated crypto infrastructure.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter+Tight:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body data-active="raises">
+  <div data-slot="header"></div>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>Live raises</h1>
+        <p class="page-head__sub">Curated private offerings from operators with track records. Diligence performed in-house.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="filter-bar">
+        <div class="filter-chips" role="group" aria-label="Filter by category">
+          <button class="chip active" type="button" aria-pressed="true">All</button>
+          <button class="chip" type="button" aria-pressed="false">Real estate</button>
+          <button class="chip" type="button" aria-pressed="false">Operating businesses</button>
+          <button class="chip" type="button" aria-pressed="false">Infrastructure</button>
+          <button class="chip" type="button" aria-pressed="false">Trade finance</button>
+          <button class="chip" type="button" aria-pressed="false">Crypto infrastructure</button>
+        </div>
+        <div class="filter-bar__right">
+          <div class="status-toggle" role="group" aria-label="Filter by status">
+            <button class="active" type="button" aria-pressed="true">Open</button>
+            <button type="button" aria-pressed="false">Closing soon</button>
+            <button type="button" aria-pressed="false">Closed</button>
+          </div>
+          <select id="sort-select" class="sort-select" aria-label="Sort raises">
+            <option>Most recent</option>
+            <option>Closing soonest</option>
+            <option>Largest raise</option>
+            <option>Smallest minimum</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <section class="container section-tight">
+      <div class="raise-grid raise-grid--featured" id="raises-grid"></div>
+    </section>
+  </main>
+
+  <div data-slot="footer"></div>
+
+  <script src="/js/data.js"></script>
+  <script src="/js/shared.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Render order — asymmetric 3-2 layout, last card featured for visual rhythm.
+      const order = [
+        'cypress-and-vine',
+        'northshore-hospitality',
+        'meridian-compute',
+        'harborline-trade',
+        'anvil-reserve'
+      ];
+
+      const grid = document.getElementById('raises-grid');
+      grid.innerHTML = order
+        .map((slug, i) => {
+          const raise = window.SUEDE_FORMAT.bySlug(slug);
+          // Bottom-right card (Anvil Reserve) gets the feature treatment.
+          return window.Suede.renderRaiseCard(raise, { featured: i === 4 });
+        })
+        .join('');
+
+      // Filter chips — visual toggle only for the demo.
+      document.querySelectorAll('.filter-chips .chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          document.querySelectorAll('.filter-chips .chip').forEach((x) => {
+            x.classList.remove('active');
+            x.setAttribute('aria-pressed', 'false');
+          });
+          chip.classList.add('active');
+          chip.setAttribute('aria-pressed', 'true');
+        });
+      });
+
+      // Status toggle — visual only.
+      document.querySelectorAll('.status-toggle button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.status-toggle button').forEach((x) => {
+            x.classList.remove('active');
+            x.setAttribute('aria-pressed', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-pressed', 'true');
+        });
+      });
+    });
+  </script>
+</body>
+</html>

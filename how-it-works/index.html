@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How it works — Suede</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter+Tight:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body data-active="how">
+  <div data-slot="header"></div>
+
+  <main>
+    <section class="page-head">
+      <div class="container-narrow">
+        <span class="eyebrow">How it works</span>
+        <h1 style="margin-top: var(--s-4); max-width: 16ch;">From application to settled capital.</h1>
+        <p class="page-head__sub" style="max-width: 58ch; margin-top: var(--s-4);">
+          The same platform, framed two ways. Toggle in the header to switch between the
+          issuer view and the investor view. The mechanics are the same; the experience differs.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         Stages — toggled by audience
+         ============================================================ -->
+    <section class="section">
+      <div class="container">
+
+        <!-- Issuer framing -->
+        <div data-audience="issuers">
+          <div class="issuer-pitch">
+            <div class="issuer-pitch__heading">
+              <span class="eyebrow">For issuers</span>
+              <h2 style="margin-top: var(--s-4);">Six stages, structured.</h2>
+              <p>
+                Most issuers move from first call to first dollar in under a quarter. The path
+                is the same regardless of asset class — what varies is the diligence depth and
+                the settlement instruments at close.
+              </p>
+            </div>
+
+            <div class="steps">
+              <div class="step">
+                <div class="step__num">01</div>
+                <div>
+                  <div class="step__title">Application</div>
+                  <p class="step__desc">Deal summary, sponsor background, capital stack. Initial fit review within five business days.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">02</div>
+                <div>
+                  <div class="step__title">Diligence</div>
+                  <p class="step__desc">Independent review of track record, deal documents, market context. Findings shared in a working draft.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">03</div>
+                <div>
+                  <div class="step__title">Listing</div>
+                  <p class="step__desc">Deal page assembled with structured terms, sponsor profile, and diligence summary. Sponsor approves before publish.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">04</div>
+                <div>
+                  <div class="step__title">Commit window</div>
+                  <p class="step__desc">Open to accredited and qualified investors. Subscription documents and commitments collected on-platform.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">05</div>
+                <div>
+                  <div class="step__title">Close</div>
+                  <p class="step__desc">Commit window closes. Final allocations confirmed. Subscription agreements executed by all parties.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">06</div>
+                <div>
+                  <div class="step__title">Settlement</div>
+                  <p class="step__desc">Capital moves from escrow to the issuer entity. Cap table updated, confirmations issued, reporting cadence begins.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Investor framing -->
+        <div data-audience="investors" class="aud-hide">
+          <div class="issuer-pitch">
+            <div class="issuer-pitch__heading">
+              <span class="eyebrow">For investors</span>
+              <h2 style="margin-top: var(--s-4);">Six stages, transparent.</h2>
+              <p>
+                Diligence is done before the deal is listed. You verify once, commit per deal,
+                and settle through whichever rail fits — wire, USDC on Base, or an agent-mediated
+                commitment with the same legal weight.
+              </p>
+            </div>
+
+            <div class="steps">
+              <div class="step">
+                <div class="step__num">01</div>
+                <div>
+                  <div class="step__title">Browse curated raises</div>
+                  <p class="step__desc">A short slate of vetted deals across real estate, operating businesses, infrastructure, and regulated crypto.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">02</div>
+                <div>
+                  <div class="step__title">Verify accreditation</div>
+                  <p class="step__desc">One-time verification via Parallel Markets or VerifyInvestor. Agent-attested credentials accepted.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">03</div>
+                <div>
+                  <div class="step__title">Commit</div>
+                  <p class="step__desc">Set your commitment amount within the deal's minimum and your remaining capacity. Reviewed instantly.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">04</div>
+                <div>
+                  <div class="step__title">Sign subscription</div>
+                  <p class="step__desc">Execute the subscription agreement in-platform. Counter-signed by the sponsor at close.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">05</div>
+                <div>
+                  <div class="step__title">Fund</div>
+                  <p class="step__desc">Settle into qualified escrow. Wire, USDC on Base, or agent settlement via x402. Held until deal close.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">06</div>
+                <div>
+                  <div class="step__title">Receive distributions</div>
+                  <p class="step__desc">Reporting and distributions per the deal terms. K-1s, quarterly letters, and on-chain attestations where applicable.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         Settlement layer
+         ============================================================ -->
+    <section class="section" style="background: var(--bg-deep); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+      <div class="container-narrow">
+        <span class="eyebrow">Settlement</span>
+        <h2 style="margin-top: var(--s-4); margin-bottom: var(--s-6); max-width: 18ch;">The on-chain settlement layer.</h2>
+
+        <p style="font-size: 1.08rem; line-height: 1.65; color: var(--ink-soft); margin-bottom: var(--s-5);">
+          Every commitment is held in qualified escrow until deal close, regardless of funding rail.
+          When the funding instrument is USDC, escrow is a vetted multisig contract on Base; when it's
+          a wire, escrow is held by Anchor Trust Company. The legal substance is identical, the
+          mechanics differ.
+        </p>
+
+        <p style="font-size: 1.05rem; line-height: 1.65; color: var(--ink-soft); margin-bottom: var(--s-5);">
+          Attestations are produced at each phase transition — commit, sign, fund, close, distribute —
+          and made available to both parties. For on-chain settlements, attestations are anchored
+          via Brightline Attestation. For wire-funded raises, attestations are countersigned by
+          Anchor Trust and the issuer's transfer agent.
+        </p>
+
+        <p style="font-size: 1.05rem; line-height: 1.65; color: var(--ink-soft); margin-bottom: var(--s-6);">
+          The full deal — terms, documents, diligence summary, attestation log, settlement state — is
+          exposed through a structured MCP endpoint. Investor agents can query, retrieve, and (with
+          credentials) commit on behalf of their principals. The human page and the machine page
+          read from the same source.
+        </p>
+
+        <div style="display: inline-flex; align-items: center; gap: var(--s-3); padding: var(--s-3) var(--s-4); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); font-family: var(--font-mono); font-size: 0.88rem; color: var(--ink-soft);">
+          <span style="color: var(--muted); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase;">Endpoint</span>
+          <span>mcp://suede.finance</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CTA
+         ============================================================ -->
+    <section class="section">
+      <div class="container-narrow" style="text-align: center;">
+        <h2 style="max-width: 22ch; margin: 0 auto var(--s-5);">Ready to see a live deal?</h2>
+        <p style="color: var(--ink-soft); font-size: 1.05rem; max-width: 50ch; margin: 0 auto var(--s-6);">
+          The current slate is open. Five raises across real estate, infrastructure, trade finance,
+          and regulated crypto.
+        </p>
+        <div style="display: flex; gap: var(--s-3); justify-content: center; flex-wrap: wrap;">
+          <a href="/raises/index.html" class="btn btn-primary btn-lg">Browse live raises</a>
+          <a href="/for-issuers/index.html" class="btn btn-secondary btn-lg">List your raise</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-slot="footer"></div>
+
+  <script src="/js/data.js"></script>
+  <script src="/js/shared.js"></script>
+</body>
+</html>
